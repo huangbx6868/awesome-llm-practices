@@ -13,6 +13,7 @@ tools, both cloud LLMs and models running locally.
 |---|---|---|
 | [F5-TTS Voice Cloning Guide](f5-tts-voice-cloning-guide.md) | F5-TTS | Local text-to-speech and zero-shot voice cloning on Apple Silicon: install, scripts, subtitle-timed dubbing, resident server, pitfalls |
 | [Offline Translation with Ollama](ollama-seed-x-qwen-translation-guide.md) | Seed-X-Instruct-7B, Qwen 3.5 (via Ollama) | Fully offline, portable translation setup on Mac: ZH→EN with Seed-X, EN→ZH with Qwen, batch translation, HTTP API |
+| [Whisper Speech-to-Text Guide](whisper-large-v3-turbo-transcription-guide.md) | whisper-large-v3-turbo | Local audio/video transcription and subtitles (txt / srt / vtt) on Apple GPU, ~14× real-time, tips for Chinese homophone errors |
 
 > The guides are currently written in Chinese.
 
